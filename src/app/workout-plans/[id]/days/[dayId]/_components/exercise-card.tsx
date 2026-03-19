@@ -2,7 +2,7 @@
 
 import { CircleHelp, Zap } from "lucide-react";
 import { useQueryStates, parseAsBoolean, parseAsString } from "nuqs";
-import { Button } from "@/src/ui/button";
+import { Button } from "@/components/ui/button";
 import type { GetWorkoutDay200ExercisesItem } from "@/app/_lib/api/fetch-generated";
 
 interface ExerciseCardProps {
