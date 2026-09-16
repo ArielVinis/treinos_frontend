@@ -6,7 +6,6 @@ import { DefaultChatTransport } from "ai";
 import { useQueryStates, parseAsBoolean, parseAsString } from "nuqs";
 import { Sparkles, X, ArrowUp } from "lucide-react";
 import { Streamdown } from "streamdown";
-import "streamdown/styles.css";
 import { useForm, useWatch } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -170,6 +169,7 @@ export function Chat({ embedded = false, initialMessage }: ChatProps) {
                   part.type === "text" ? (
                     <Streamdown
                       key={index}
+                      caret="block"
                       isAnimating={
                         isStreaming &&
                         messages[messages.length - 1]?.id === message.id
